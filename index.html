@@ -124,7 +124,7 @@
 
       <nav class="navbar navbar-expand-md navbar-dark fixed-top bg-dark">
         <div class="container-fluid">
-          <a class="navbar-brand" href="#">SmartFit</a>
+          <a class="navbar-brand" href="/index.html">SmartFit</a>
           <button
             class="navbar-toggler"
             type="button"
@@ -139,24 +139,40 @@
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav me-auto mb-2 mb-md-0">
               <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                <a class="nav-link active" aria-current="page" href="/index.html">Inicio</a>
               </li>
-              <li class="nav-item"><a class="nav-link" href="#">Link</a></li>
-              <li class="nav-item">
-                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-              </li>
-            </ul>
-            <form class="d-flex" role="search">
-              <input
-                class="form-control me-2"
-                type="search"
-                placeholder="Search"
-                aria-label="Search"
-              />
-              <button class="btn btn-outline-success" type="submit">
-                Search
-              </button>
-            </form>
+
+              <!--Inicio Instrutores-->
+
+              <div class="dropdown">
+  <a class="btn btn-secondary dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Instrutor
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="/cadastrar_instrutor.html">Cadastrar Instrutor</a></li>
+    <li><a class="dropdown-item" href="/listar_instrutores.html">Listar Instrutores</a></li>
+  </ul>
+</div>
+
+  <!--Fim Instrutores-->
+
+  <!--Inicio ALuno-->
+
+<div class="dropdown">
+  <a class="btn btn-secondary dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+    Alunos
+  </a>
+
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="/cadastrar_aluno.html">Cadastrar Aluno</a></li>
+    <li><a class="dropdown-item" href="/listar_alunos.html">Listar Alunos</a></li>
+  </ul>
+</div>
+
+    <!--Fim  ALuno-->
+
+            </ul>  
           </div>
         </div>
       </nav>
@@ -194,7 +210,7 @@
       </div>
     </footer>
     <!--Rodapé-->
-    
+
     <script
       src="../assets/dist/js/bootstrap.bundle.min.js"
       class="astro-vvvwv3sm"
